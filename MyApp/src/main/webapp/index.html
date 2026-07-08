@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+<h2>Registration Form</h2>
+<form action="login.html" method="get" name="regForm" onsubmit="return validation()">
+
+<div id="div1">
+<table border ="1px solid black">
+<tr>
+<th>
+<div>
+<span>Enter Name:</span>
+<input type="text" name="txtFirstName">
+</div>
+
+<div>
+<span>Enter Password:</span>
+<input type="password" name="txtPassword">
+</div>
+
+<div>
+<span>Enter email:</span>
+<input type="email" name="txtEmail">
+</div>
+
+<div>
+<span>Select Gender:</span>
+Male:<input type="radio" name="gender" value ="male">
+Female:<input type="radio" name="gender" value ="female">
+</div>
+
+<div>
+<span>Select Age Group:</span>
+<select name="age">
+<option value="select" selected ="selected"> Select </option>
+<option value="21-25">21-25</option>
+<option value="25-30">25-30</option>
+<option value="30-35">30-35</option>
+<option value="none">none</option>
+</select>
+</div>
+
+<div>
+<input type="button" value="LOGIN" onClick="location.href='login.html'">
+<input type="submit" value="Register">
+</div>
+</th>
+</tr>
+</table>
+<div>
+<input type="checkbox" name="terms">
+Agree Terms and Conditions!!
+</div>
+
+</div>
+</form>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="wizardPage">
+		<list key="groupId">
+			<item value="com.app"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="LibraryManagementSystem"/>
+			<item value="SpringAOPDemo2"/>
+			<item value="SpringAOPDemo1"/>
+			<item value="OnlineBookShop1"/>
+			<item value="OnlineBookShop"/>
+			<item value="SpringIOCDemo"/>
+			<item value="HibernateDemo2"/>
+			<item value="ManyToManyDemoHibernate"/>
+			<item value="OnlineCourseRegistrationSystem"/>
+			<item value="HibernateDemo1"/>
+			<item value="HibernateDemo"/>
+			<item value="BeanDemo"/>
+			<item value="JSPDirectiveDemo"/>
+			<item value="JSPDemo"/>
+			<item value="CookieDemo"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\prern\OneDrive\Documents\java\eclipse\Advance Java"/>
+			<item value="C:\Users\prern\OneDrive\Documents\java\eclipse\Advance Java\SpringDIDemo\resources\beans.xml"/>
+			<item value="C:\Users\prern\OneDrive\Documents\java\eclipse\Advance Java\OnlineCourseRegistrationSystem"/>
+			<item value="C:\Users\prern\OneDrive\Documents\java\eclipse\Advance Java\UniversityResultApplication"/>
+			<item value="C:\Users\prern\OneDrive\Documents\java\eclipse\Advance Java\HibernateDemo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.app"/>
+			<item value="com.app.SpringDIDemo"/>
+			<item value="maven_ar"/>
+		</list>
+		<list key="groupId">
+			<item value="com.app"/>
+			<item value="maven-ar"/>
+		</list>
+		<list key="artifactId">
+			<item value="SpringDIDemo3"/>
+			<item value="SpringDIDemo2"/>
+			<item value="SpringDIDemo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.wizards.CustomArchetypeDialog">
+	</section>
+</section>
