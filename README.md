@@ -72,5 +72,3 @@ This repository is created for:
 - Apache Tomcat
 - Git & GitHub
 
-
-## ⭐ If you find this repository helpful, feel free to explore the code and use it for learning purposes.
