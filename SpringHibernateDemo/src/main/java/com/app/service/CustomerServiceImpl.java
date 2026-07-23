@@ -24,7 +24,7 @@ public class CustomerServiceImpl implements CustomerService{
 	@Transactional
 	public void saveCustomer(Customer theCustomer) {
 		// TODO Auto-generated method stub
-		customerDao.saveCustomer(theCustomer);				
+		customerDao.saveCustomer(theCustomer);
 	}
 	@Override
 	@Transactional

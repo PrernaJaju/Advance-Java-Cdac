@@ -14,7 +14,7 @@ import com.app.entity.Customer;
 public class CustomerImpl implements CustomerDao{
 	@Autowired
 	private SessionFactory sessionFactory;
-
+ 
 	@Override
 	public List<Customer> getCustomers() {
 		// TODO Auto-generated method stub

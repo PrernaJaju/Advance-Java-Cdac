@@ -14,7 +14,6 @@ import org.springframework.web.servlet.view.InternalResourceViewResolver;
 @ComponentScan(basePackages = "com.app")
 @EnableTransactionManagement
 public class WebMvcConfig implements WebMvcConfigurer {
-
 	@Bean
     public InternalResourceViewResolver internalResourceViewResolver() {
 
@@ -36,6 +35,7 @@ public class WebMvcConfig implements WebMvcConfigurer {
 		            .addResourceLocations("/resources/**");
 		
 	}
+	
 	
 	
 }
